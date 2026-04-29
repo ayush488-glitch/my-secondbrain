@@ -1,24 +1,75 @@
-# Build Your Own AI-Maintained Second Brain
+<div align="center">
 
-A practical playbook for building a personal knowledge system with Obsidian, Claude, Codex, and an LLMWiki-style folder structure.
+# AI-Maintained Second Brain
 
-The goal is not to create another notes app. The goal is to create a **source-grounded personal wiki** where:
+Build a source-grounded personal wiki with Obsidian, Claude, Codex, and LLMWiki.
 
-- you capture raw material;
-- AI turns it into structured knowledge;
-- every claim points back to a source;
-- contradictions are flagged instead of silently overwritten;
-- your notes compound over time.
+[![Obsidian](https://img.shields.io/badge/Obsidian-Markdown%20Vault-7C3AED?style=for-the-badge)](https://obsidian.md)
+[![Claude](https://img.shields.io/badge/Claude-MCP%20Filesystem-D97706?style=for-the-badge)](https://claude.ai)
+[![Codex Skill](https://img.shields.io/badge/Codex-Skill%20Included-111827?style=for-the-badge)](skills/llmwiki-second-brain)
+[![License](https://img.shields.io/badge/License-MIT-059669?style=for-the-badge)](#license)
 
-This repo gives you the full setup: folder structure, prompts, command templates, and operating workflow.
+**Capture raw material. Let AI structure it. Query it later with citations.**
 
-If you do not want to follow the full manual setup, this repo also includes an installable Codex skill at [`skills/llmwiki-second-brain`](skills/llmwiki-second-brain/). The skill can scaffold the vault automatically from the bundled templates.
+[Fast Skill Setup](#fast-path-use-the-codex-skill) | [Manual Setup](#step-1-install-obsidian) | [Templates](templates) | [Example Vault](examples)
+
+</div>
+
+---
+
+## Why This Exists
+
+Most "second brains" quietly become graveyards: highlights, transcripts, PDFs, chat logs, meeting notes, and random markdown files that never turn into usable knowledge.
+
+This project gives you a working pattern for an **AI-maintained personal wiki**:
+
+| Layer | Purpose | Owner |
+|---|---|---|
+| `raw/` | Immutable source material | You |
+| `wiki/` | Structured pages, citations, syntheses | AI assistant |
+| `CLAUDE.md` / `AGENTS.md` | Operating rules for Claude and Codex | You + AI |
+
+The goal is not another note-taking ritual. The goal is a system where every important idea can be traced back to a source, every contradiction is visible, and your knowledge compounds over time.
+
+---
+
+## What You Get
+
+| Included | What it does |
+|---|---|
+| Full playbook | Step-by-step setup for Obsidian, Claude, Codex, MCP, and GitHub |
+| Starter templates | `CLAUDE.md`, `AGENTS.md`, `wiki/index.md`, `wiki/log.md`, and Claude commands |
+| Codex skill | One-command agent workflow for scaffolding a new LLMWiki vault |
+| Example vault | Tiny fictional example showing raw/source/concept/index/log pages |
+| Safety rules | Keeps private raw notes out of public repos and forces source-grounded answers |
+
+---
+
+## Two Ways To Use This
+
+### Option A: Let Codex Scaffold It
+
+Use the bundled skill when you want the agent to do the setup:
+
+```text
+Use the LLMWiki Second Brain skill to create my vault at ~/Documents/LLMWiki.
+```
+
+This creates the folders, schema files, command templates, starter index, and starter log.
+
+### Option B: Follow The Playbook
+
+Read the setup guide below if you want to understand every piece and assemble it manually.
+
+Either way, you end up with the same system:
+
+```text
+capture -> ingest -> query -> synthesize -> lint
+```
 
 ---
 
 ## What You Are Building
-
-Most second brains fail because they become a graveyard of notes. You save articles, transcripts, highlights, chat logs, and PDFs, but the system never turns them into usable knowledge.
 
 LLMWiki fixes that by separating your knowledge system into three layers:
 
@@ -1003,6 +1054,12 @@ capture -> ingest -> query -> synthesize -> lint
 - [MCP filesystem server](https://github.com/modelcontextprotocol/servers/blob/main/src/filesystem/README.md)
 - [OpenAI Codex](https://openai.com/codex)
 - [GitHub repository docs](https://docs.github.com/en/repositories/creating-and-managing-repositories)
+
+---
+
+## License
+
+MIT. See [LICENSE](LICENSE).
 
 ---
 
