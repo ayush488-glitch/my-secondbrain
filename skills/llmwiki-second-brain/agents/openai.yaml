@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLMWiki Second Brain"
+  short_description: "Scaffold and configure an AI-maintained Obsidian second brain."
+  default_prompt: "Create an LLMWiki second brain vault for me using this skill."

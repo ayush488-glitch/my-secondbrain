@@ -1,0 +1,19 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private local vault content if someone works in this repo directly
+/raw/
+/wiki/
+
+# Local environment files
+.env
+.env.*
+
+# Dependency/build noise
+node_modules/
+dist/
+build/
+.cache/
